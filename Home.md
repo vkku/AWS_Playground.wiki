@@ -1,1 +1,1 @@
-### Manage Multiple Cloud Instances : https://aviatrix.com/
+### Manage Multiple Cloud Instances : https://aviatrix.com/ (Network Manager in Console -> VPC being an alternative)
